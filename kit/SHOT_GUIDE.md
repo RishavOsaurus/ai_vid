@@ -10,8 +10,8 @@ def _(c, t, s):                                  # t = seconds into the shot, s(
     yards(c)
     player(c,'WAS',960,1045,1.4,t,'16','e','hips')
     yield
-    tag(c,t,.4,1400,330,'TONY ROBINSON','quarterback')
-    if t>s(1): bigword(c,t,s(1)+.3,960,200,'THIRTEEN TO SEVEN',90,GOLD)
+    tag(c,t,.4,1400,330,'PERSON NAME','who they are')
+    if t>s(1): bigword(c,t,s(1)+.3,960,200,'THE BIG MOMENT',90,GOLD)
 
 def thumbnail(c): ...                            # optional
 finish()                                         # always the last line
