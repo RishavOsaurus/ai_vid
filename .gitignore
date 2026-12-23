@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+work/
+videos/*
+!videos/.gitkeep
+ideas.md
+.claude/settings.local.json

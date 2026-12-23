@@ -1,0 +1,14 @@
+{
+  "channel_name": "My Channel",
+  "prompt": "generic",
+  "video_minutes": "8-12",
+  "number_of_ideas": 10,
+  "approve": [],
+  "tts": {
+    "command": "edge-tts --file {text_file} --voice {voice} --rate={rate} --write-media {out}",
+    "voice": "en-US-RogerNeural",
+    "rate": "+0%",
+    "format": "mp3"
+  },
+  "sfx_volume": 0.42
+}
