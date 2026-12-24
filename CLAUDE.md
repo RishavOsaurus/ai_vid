@@ -88,8 +88,9 @@ Safety stop, always: if a script makes a claim about crime, drugs, injury or mis
 4. **Drawings are generic.** No real logos, no copied film or broadcast frames, no real magazine covers. People are simple cartoons in plain colors.
 5. **The script file is spoken words only.** No headings, notes, symbols or links. Write scores, ordinals and money the way they are said: "thirteen to seven", "October fourth".
 6. **Script and audio must match.** If the script changes after the voice is made, record it again.
-7. **Look at the stills.** Open every sheet in `check/` before rendering. Fix overlaps, cut-off text and wrong numbers.
-8. **Be honest at handover.** You cannot hear audio, so ask the user to listen once before uploading.
+7. **Thumbnails.** Every video, with every prompt, gets a big close-up thumbnail made with `kit/thumb.py`, following "Thumbnails that get clicks" in `kit/SHOT_GUIDE.md`. Never use the small video characters. Do not spend paid credits on one unless the user asks.
+8. **Look at the stills.** Open every sheet in `check/` before rendering. Fix overlaps, cut-off text and wrong numbers.
+9. **Be honest at handover.** You cannot hear audio, so ask the user to listen once before uploading.
 
 ## Limits
 The ready-made sets lean toward football and everyday interiors. For other subjects, draw the sets, clothes and props the story needs inside that video's `shots.py`. Never put a stadium or player in a story that has none.

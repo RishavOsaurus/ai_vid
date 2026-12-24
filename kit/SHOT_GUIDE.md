@@ -53,3 +53,11 @@ Call `yards(c, offset)` on stadiums. `offset=-t*400` makes the field scroll unde
 - A counter must land on its number before the sentence ends.
 - `scale 0` crashes the drawing. Always use `S(k)`.
 - Vary the action: a video of people standing still loses viewers.
+
+## Thumbnails that get clicks
+Do not reuse the small video characters for a thumbnail. Use `kit/thumb.py` (layers, `stadium`, `under` for outline and glow, `words`, `bill`, `show`). Start from `kit/example_thumb.py`, put the art in `work/<slug>/thumb_art.py` and call `thumb.show(c, thumb_art.make())` from `thumbnail(c)`.
+For people other than the example, `kit/faces.py` draws close-up heads (`head`, moods angry shock sad smug firm) and shoulders (`torso`): `from faces import *`.
+- One large face, chest up, filling about 40% of the frame, with a strong emotion and eyes looking at the object of the story.
+- One clear conflict that reads without the title. Two to four huge words that add to the title and do not repeat it. Colour the key word.
+- Blurred background, white outline and glow around the character. Keep the bottom right corner free of text (YouTube puts the video length there).
+- View it at 320 pixels wide before finishing. No real logos and no realistic copy of a real face.

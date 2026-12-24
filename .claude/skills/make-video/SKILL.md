@@ -15,6 +15,7 @@ Keep a visible task list with these steps.
 4. **Voice.** Run `python pipeline.py <slug> --until timing`. It records the voice and does step 5's `align`. If the TTS command fails, show the error in plain words and offer two routes: fix the command in `config.json`, or let the user save their own audio as `work/<slug>/voice.mp3`.
 5. **Timing.** Run `list`. If the score is above 1.5 or sentences are flagged, compare the script with what was spoken.
 6. **Animate.** Read `kit/SHOT_GUIDE.md` and skim `kit/example_shots.py`. In `work/<slug>/`, write `shots.md` (shot, sentences, picture, labels), then `shots.py` with a `thumbnail(c)`. Use sets and clothes that fit the subject and period. Add new sets or people inside this video's `shots.py`.
+   For the thumbnail, always follow "Thumbnails that get clicks" in the guide, whatever the subject or prompt: copy `kit/example_thumb.py` to `work/<slug>/thumb_art.py` and redraw it for this story. Draw it, look at it full size and at 320 pixels wide, and fix it before finishing.
 7. **Check.** Run `check` and open every sheet. Fix and run it again with `--shots`. Send the user the sheets. Stop if `stills` is in `approve`.
 8. **Render.** Run `python pipeline.py <slug> --yes` in the background, since a 10-minute video can take 10 minutes or more. It also joins, mixes and captions the video.
 9. **Title, description and tags.** Follow the `publish-pack` skill.

@@ -165,6 +165,6 @@ def _(c,t,s):
     yield
     fx('unlock',1.1)
 def thumbnail(c):
-    """1920x1080 canvas, saved as 1280x720"""
-    c.set_source_surface(bgsurf(*N),-120,-67);c.paint();glow(c,1380,420,240,(1,.75,.3),.75,3.2);who(c,'reg1',557,1330,2.35,1.2,'sad','sad');ring(c,1390,320,1.75,1.2);thumb_text(c,'2-5 WORDS HERE')
+    """1920x1080 canvas, saved as 1280x720. Draw the art in thumb_art.py (start from kit/example_thumb.py)"""
+    import thumb,thumb_art;thumb.show(c,thumb_art.make())
 finish()

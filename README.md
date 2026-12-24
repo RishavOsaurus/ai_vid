@@ -122,4 +122,4 @@ Your scripts, videos, working files and `ideas.md` are ignored by git, so they a
 
 ## Licenses
 
-`kit/engine.py` is MIT ([license](kit/LICENSE_engine.txt)). The Poppins font uses the SIL Open Font License ([license](kit/fonts/OFL.txt)). No license has been chosen for the rest of the project yet.
+`kit/engine.py` is MIT ([license](kit/LICENSE_engine.txt)). The Poppins font uses the SIL Open Font License ([license](kit/fonts/OFL.txt)). So does the Anton font used on thumbnails ([license](kit/fonts/Anton-OFL.txt)). No license has been chosen for the rest of the project yet.
