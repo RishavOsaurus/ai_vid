@@ -127,7 +127,7 @@ def render(d,only=None):
         o=os.path.join(b,f"{q['n']:03d}.mp4");return not(os.path.exists(o) and os.path.exists(o+'.key') and open(o+'.key').read()==key(F,q))
     todo=[(d,q['n']) for q in F.SH if(q['n'] in only if only else stale(q))];print(f'render: {len(todo)} of {len(F.SH)} shots need drawing',flush=True)
     if todo:
-        with ProcessPoolExecutor(max(1,min(8,(os.cpu_count() or 2)))) as ex:
+        with ProcessPoolExecutor(max(1,min(int(os.environ.get("RENDER_WORKERS",8)),(os.cpu_count() or 2)))) as ex:
             for i,n in enumerate(ex.map(_seg,todo),1):print(f'render: shot {n} done ({i}/{len(todo)})',flush=True)
 def finish(d):
     import sound;F=load(d);b=os.path.join(d,'build');nm=os.path.basename(os.path.abspath(d));out=os.path.join(ROOT,'videos',nm);os.makedirs(out,exist_ok=True)

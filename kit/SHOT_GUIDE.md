@@ -38,6 +38,8 @@ Call `yards(c, offset)` on stadiums. `offset=-t*400` makes the field scroll unde
 - Kits: WAS DAL NYG STL UT VA GHOST. New: `KIT['GB']=(jersey,helmet,stripe,pants,number_color,sock)`, colors from `hexc('203731')`.
 - New person: `add('lombardi',skin='d',hair_col=hexc('777777'),shirt=...,jacket=...,tie=...,pants=...,glasses=True)`. Options: hair short curly slick long bun bald; mustache stubble cap(color) chubby female chibi(child) star(badge).
 
+For football before about 1950, call `old_era()` right after the import: leather helmets, no face masks. `lcup(c,x,y,s)` is a period trophy. `import fb; fb.SHOES['NYG']=hexc('f6f2e6')` changes one team's shoe color.
+
 ## Props (before `yield`)
 `football trophy ring ringbox padlock(op=0..1) calendar paper check money bar winbox star sparkle confetti picket sign bus tv bars desk table lamp couch plant window icon_man cracks egg spot(glow) dim`
 
@@ -53,6 +55,10 @@ Call `yards(c, offset)` on stadiums. `offset=-t*400` makes the field scroll unde
 - A counter must land on its number before the sentence ends.
 - `scale 0` crashes the drawing. Always use `S(k)`.
 - Vary the action: a video of people standing still loses viewers.
+
+- A person who falls over is drawn from the feet, so start them near one edge and let them fall toward the middle, about 120 higher than standing.
+- Sound names are only the ones in `kit/sound.py`. `check` does not test them, so a wrong name stops the video at the finish step.
+- The `HALL` set has championship rings on the wall. Use it only when that fits.
 
 ## Thumbnails that get clicks
 Do not reuse the small video characters for a thumbnail. Use `kit/thumb.py` (layers, `stadium`, `under` for outline and glow, `words`, `bill`, `show`). Start from `kit/example_thumb.py`, put the art in `work/<slug>/thumb_art.py` and call `thumb.show(c, thumb_art.make())` from `thumbnail(c)`.

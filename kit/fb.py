@@ -68,6 +68,8 @@ def arm2(c,sx,sy,a1,a2,col,skin,w=30):
     shade(c,lambda:rrect(c,-w/2+3,-6,w-6,80,12),lambda:c.rectangle(w*.12,-10,w,100),skin,darker(skin,.82))
     rrect(c,-w/2+1,54,w-2,16,5);fs(c,WHITE+(1,),2.4)
     c.arc(0,84,15,0,6.3);fs(c,skin);c.restore()
+SHOES={}  # kit name -> shoe color, when a team is not in black shoes
+MASK=True  # face masks; extras.old_era() turns them off and gives everyone leather helmets
 def helmet(c,kit):
     j,h,st,_,_,_=KIT[kit]
     def shell():
@@ -94,7 +96,7 @@ def player(c,kit,x,y=1035,s=1.2,t=0,num='10',skin='e',pose='hips',expr='neutral'
     for lx in(-28,28):
         shade(c,lambda:rrect(c,lx-17,-104,34,86,8),lambda:c.rectangle(lx+4,-110,30,100),sock,darker(sock))
         shade(c,lambda:(c.move_to(lx-28,-232),c.line_to(lx+28,-232),c.line_to(lx+22,-92),c.line_to(lx-22,-92),c.close_path()),lambda:c.rectangle(lx+7,-240,34,160),pn,darker(pn))
-        rrect(c,lx-24+(0 if lx>0 else -8),-28,48,28,12);fs(c,hexc('2a2628'))
+        rrect(c,lx-24+(0 if lx>0 else -8),-28,48,28,12);fs(c,SHOES.get(kit,hexc('2a2628')))
     c.save();c.translate(0,-228);c.scale(1+br,1+br)
     bf=p.get('both_front') or (to and k>.5 and POSES[to].get('both_front'))
     if not bf:arm2(c,-76,-146,p['ba1'],p['ba2'],j,sk)
@@ -136,7 +138,7 @@ def runner(c,kit,x,y,s=1.,ph=0,num='20',skin='e',flip=False,ball=False,arm=None,
     def leg(p,sh):
         if still:a,k=(-.35,.3) if sh==1 else(.4,.15)
         else:a,k=-.85*math.sin(p)-.12,.25+1.05*max(0,math.cos(p))
-        q=1 if sh==1 else .82;limb(c,0,0,a,92,k,88,46,32,darker(pn,q),darker(sock,q),hexc('2a2628'),0)
+        q=1 if sh==1 else .82;limb(c,0,0,a,92,k,88,46,32,darker(pn,q),darker(sock,q),SHOES.get(kit,hexc('2a2628')),0)
     leg(ph+math.pi,.8)
     c.save();c.rotate(lean)
     if arm_b is None:ab=(.9*math.sin(ph),-1.35)
@@ -153,7 +155,7 @@ def runner(c,kit,x,y,s=1.,ph=0,num='20',skin='e',flip=False,ball=False,arm=None,
     sh=lambda:(c.new_path(),c.move_to(20,-20),c.curve_to(34,-24,46,-26,44,-30),c.curve_to(20,-66,-50,-54,-48,2),c.curve_to(-48,30,-30,42,-6,40),c.curve_to(4,26,0,-8,20,-20),c.close_path())
     shade(c,sh,lambda:c.rectangle(-60,-60,34,120),h,darker(h));c.move_to(36,-36);c.curve_to(10,-58,-30,-46,-40,-10);stroke(c,7,st)
     c.new_path();c.arc(-18,8,6,0,6.3);c.set_source_rgba(0,0,0,.4);c.fill()
-    for lw,cl in((8,LINE),(4,(.86,.87,.88))):
+    for lw,cl in((8,LINE),(4,(.86,.87,.88))) if MASK else():
         c.move_to(0,20);c.line_to(50,16);c.line_to(46,34);c.line_to(0,34);c.move_to(50,16);c.line_to(46,-6);stroke(c,lw,cl)
     c.restore()
     if arm is None:ar=(-.5,-1.75) if ball else(-.9*math.sin(ph),-1.35)
