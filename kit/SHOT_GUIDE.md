@@ -48,6 +48,14 @@ For football before about 1950, call `old_era()` right after the import: leather
 - Pop your own drawing in: `k=pop(t,t0)` then scale by `S(k)`.
 - Sounds for labels are automatic. Add others with `fx(kind,t0)`: crowd chant whoosh ding tock tick thud boom heart gavel lock unlock door smash splat hit crack siren engine shutter coins paper.
 
+## Like and subscribe shout-outs
+`from shoutout import *` in `shots.py`, and call these after `yield`:
+- `panel(c,t,t0,x,y,scale,'HEADING',like,sub,bell)`: big animated panel. A hand taps like, subscribe and the bell. Set `like`, `sub` and `bell` to the seconds when the narrator says the words. With no heading it shows `channel_name` from `config.json`.
+- `corner(c,t,t0,t1)`: small silent button row that slides in at the bottom and leaves. Keep the area empty and use it at most once.
+Give each spoken shout-out its own shot, with a character or object from that story on the left and the panel on the right (about x 1250, y 520).
+
+`from gridiron import *` adds shared football helpers: `P`, `fans`, `crowdp`, `posts`, `field`, `plane`, `bfly`, `clockbox`, `burst`, `tally`.
+
 ## Mistakes already made once
 - Tags at a head: keep them beside the face, or at least 60 px above it.
 - Picket signs reach about 830 px above the feet at scale 1.15. Lower the scale if they clip.

@@ -90,7 +90,8 @@ Safety stop, always: if a script makes a claim about crime, drugs, injury or mis
 6. **Script and audio must match.** If the script changes after the voice is made, record it again.
 7. **Thumbnails.** Every video, with every prompt, gets a big close-up thumbnail made with `kit/thumb.py`, following "Thumbnails that get clicks" in `kit/SHOT_GUIDE.md`. Never use the small video characters. Do not spend paid credits on one unless the user asks.
 8. **Look at the stills.** Open every sheet in `check/` before rendering. Fix overlaps, cut-off text and wrong numbers.
-9. **Be honest at handover.** You cannot hear audio, so ask the user to listen once before uploading.
+9. **Shout-outs.** Every video, with every prompt, asks viewers to like, subscribe and comment: one short line that fits the story at 25-40%, and one after the ending. Follow "Channel shout-outs" in the active prompt and animate both with `kit/shoutout.py`. Leave them out only if the user asks. If the user pastes their own script, do not change its wording: offer the lines, or use the silent `corner()` buttons.
+10. **Be honest at handover.** You cannot hear audio, so ask the user to listen once before uploading.
 
 ## Limits
 The ready-made sets lean toward football and everyday interiors. For other subjects, draw the sets, clothes and props the story needs inside that video's `shots.py`. Never put a stadium or player in a story that has none.

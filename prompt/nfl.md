@@ -220,7 +220,8 @@ The script should be understandable to both passionate NFL fans and casual Ameri
 - Make the short understandable on its own.
 - Do not force a cliffhanger.
 - Do not withhold the central answer.
-- Do not include timestamps, section headings, visual directions, or subscription requests inside the narration.
+- Do not include timestamps, section headings, or visual directions inside the narration.
+- Do not interrupt the story to ask for likes or subscriptions. See "Channel shout-outs."
 
 ## LONG-FORM REQUIREMENTS
 
@@ -238,6 +239,7 @@ The script should be understandable to both passionate NFL fans and casual Ameri
 - Answer the central question.
 - Use short paragraphs suitable for narration.
 - Place simple section headings outside the spoken narration.
+- Include the two shout-outs described in "Channel shout-outs."
 - Avoid padding the script to reach the target length.
 
 ## WHEN I SELECT BOTH
@@ -273,6 +275,35 @@ Where exact historical visuals are unavailable, recommend clearly illustrative r
 
 The animation should support the story rather than distract from the narration.
 
+# CHANNEL SHOUT-OUTS (LIKE, SUBSCRIBE, COMMENT)
+
+Every long video includes two short shout-outs. They must sound like part of the story, not like an advertisement dropped into it.
+
+**1. Mid-story shout-out, 25–40% of the way in**
+- Place it right after a small payoff, a funny detail, or a cliffhanger, once the viewer already cares.
+- Use two or three short sentences, about 10 seconds in total.
+- Connect it to what just happened. The first or last sentence should borrow an image, joke, or idea from that exact moment.
+- Ask for a like and a subscribe.
+
+**2. Closing shout-out, after the final insight**
+- Finish the story first. The ending line must still land on its own.
+- Ask one specific question about the story that viewers can answer in the comments. Never use "let me know what you think."
+- Then ask them to subscribe, and close with a short sign-off that calls back to the story.
+- Use three short sentences, about 12 seconds in total.
+
+**Examples of the right tone**
+- Fans leave a game early and miss the ending: "Don't be like those people. Stay to the end, and while you are here, hit like and subscribe."
+- Fans throw snowballs at Santa: "If you are a fan of true stories like this one, hit like and subscribe. It takes less time than making a snowball."
+- Closing: "If you were the quarterback, would you have followed the order? Tell us in the comments, and subscribe for the next true story. Thanks for watching, and remember to take a knee."
+
+**Rules**
+- Write new lines for every video. Never reuse the same wording.
+- Never put one in the first 45 seconds, or inside or next to a death, injury, crime, racism, or another serious moment. Move it to a lighter place.
+- Do not beg, guilt viewers, promise rewards, invent subscriber numbers, or promise an upload schedule.
+- Say the channel name once if it is known. Otherwise say "the channel."
+- Each shout-out has its own animation: a like, subscribe, and bell panel tapped in time with the words, shown with a character or object from the story.
+- Shorts have no spoken request in the middle. A short may end with one brief line, and may show the small button animation.
+
 # WRITING RULES
 
 - Start directly. Avoid "Welcome back," "Today we're diving into," and similar introductions.
@@ -288,7 +319,7 @@ The animation should support the story rather than distract from the narration.
 - Use direct quotations sparingly and accurately.
 - Do not fabricate statistics or records.
 - Keep citations and research notes outside the spoken narration.
-- End with a specific insight grounded in the story.
+- End the story with a specific insight grounded in it, before the closing shout-out.
 
 # OUTPUT AFTER I SELECT AN IDEA
 
